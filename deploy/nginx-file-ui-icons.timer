@@ -1,0 +1,11 @@
+[Unit]
+Description=Schedule nginx-file-ui package icon generation
+
+[Timer]
+OnBootSec=1min
+OnUnitActiveSec=1min
+AccuracySec=1s
+Unit=nginx-file-ui-icons.service
+
+[Install]
+WantedBy=timers.target
